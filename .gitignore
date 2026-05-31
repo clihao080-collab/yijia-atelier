@@ -1,0 +1,5 @@
+assets/*.png
+aliyun-fc/node_modules/
+aliyun-fc/*.zip
+.deploy-site/
+*.zip
